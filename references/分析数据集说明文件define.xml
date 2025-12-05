@@ -1,0 +1,3032 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="define2-0-0.xsl"?>
+<ODM
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     xmlns="http://www.cdisc.org/ns/odm/v1.3"
+     xmlns:def="http://www.cdisc.org/ns/def/v2.0"
+     ODMVersion="1.3.2"
+     FileType="Snapshot"
+     FileOID="注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验.ADaM-IG.1.0"
+     CreationDateTime="2024-11-26T16:51:54">
+   <Study OID="注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验.ADaM-IG.1.0">
+      <GlobalVariables>
+         <StudyName>注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验</StudyName>
+         <StudyDescription>MR32202</StudyDescription>
+         <ProtocolName>注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验</ProtocolName>
+      </GlobalVariables>
+      <MetaDataVersion OID="MDV.注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验.ADaM-IG.1.0"
+                       Name="Study 注射用透明质酸钠溶液改善面部皮肤状态的有效性和安全性的多中心、前瞻性、随机、无治疗对照临床试验 Data Definitions"
+                       Description="MR32202"
+                       def:DefineVersion="2.0.0"
+                       def:StandardName="ADaM-IG"
+                       def:StandardVersion="1.0">
+         <def:SupplementalDoc>
+            <def:DocumentRef leafID="LF.adrg"/>
+         </def:SupplementalDoc>
+         <ItemGroupDef OID="IG.ADAE" Name="ADAE" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADAE"
+                       Purpose="Analysis"
+                       def:Structure="每人每事件一记录"
+                       def:Class="事件"
+                       def:ArchiveLocationID="LF.ADAE">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADAE.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.SUBJID" OrderNumber="2" Mandatory="No" KeySequence="1"
+                     Role="Identifier"/>
+            <ItemRef ItemOID="IT.ADAE.AEYN" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.ID" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.SPID" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AETERM" OrderNumber="6" Mandatory="Yes" KeySequence="2"
+                     Role="Dictionary Coding"/>
+            <ItemRef ItemOID="IT.ADAE.AESTDTC" OrderNumber="7" Mandatory="No" Role="Timing"/>
+            <ItemRef ItemOID="IT.ADAE.AESER" OrderNumber="8" Mandatory="Yes" Role="Descriptive"/>
+            <ItemRef ItemOID="IT.ADAE.AEOPREL" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEREL" OrderNumber="10" Mandatory="No" Role="Descriptive"/>
+            <ItemRef ItemOID="IT.ADAE.AEACT" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEDRP" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEOUT" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEENDTC" OrderNumber="14" Mandatory="No" Role="Timing"/>
+            <ItemRef ItemOID="IT.ADAE.SAEYN" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.SAETXT" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.ARM" OrderNumber="17" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.FAS" OrderNumber="18" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.PPS" OrderNumber="19" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.SS" OrderNumber="20" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AESERN" OrderNumber="21" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AERELN" OrderNumber="22" Mandatory="No" Role="Descriptive"/>
+            <ItemRef ItemOID="IT.ADAE.AEOPRELN" OrderNumber="23" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEACTN" OrderNumber="24" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEOUTN" OrderNumber="25" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AESAEN" OrderNumber="26" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AEDRPN" OrderNumber="27" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.ARMCD" OrderNumber="28" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADAE.AERPTERM" OrderNumber="29" Mandatory=""/>
+            <def:leaf ID="LF.ADAE" xlink:href="adae.xpt">
+               <def:title>adae.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADBLD" Name="ADBLD" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADBLD"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADBLD">
+            <Description>
+               <TranslatedText xml:lang="en">血常规实验室分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADBLD.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADBLD.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.BLD" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.BLDDTC" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.ID" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.HB" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.HBCS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.HBDESC" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.WBC" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.WBCCS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.WBCDESC" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.RBC" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.RBCCS" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.RBCDESC" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.PLT" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.PLTCS" OrderNumber="17" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.PLTDESC" OrderNumber="18" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.NEU" OrderNumber="19" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.NEUCS" OrderNumber="20" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.NEUDESC" OrderNumber="21" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.ARM" OrderNumber="22" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.FAS" OrderNumber="23" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.PPS" OrderNumber="24" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.SS" OrderNumber="25" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.VISITNUM" OrderNumber="26" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.ARMCD" OrderNumber="27" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADBLD.SITEID" OrderNumber="28" Mandatory=""/>
+            <def:leaf ID="LF.ADBLD" xlink:href="adbld.xpt">
+               <def:title>adbld.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADCHM" Name="ADCHM" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADCHM"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADCHM">
+            <Description>
+               <TranslatedText xml:lang="en">血生化实验室分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADCHM.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADCHM.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.CHM" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.CHMDTC" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ID" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ALT" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ALTCS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ALTDESC" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.AST" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ASTCS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ASTDESC" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.CR" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.CRCS" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.CRDESC" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.BUN" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.BUNCS" OrderNumber="17" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.BUNDESC" OrderNumber="18" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.URE" OrderNumber="19" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.URECS" OrderNumber="20" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.UREDESC" OrderNumber="21" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ARM" OrderNumber="22" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.FAS" OrderNumber="23" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.PPS" OrderNumber="24" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.SS" OrderNumber="25" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.VISITNUM" OrderNumber="26" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.ARMCD" OrderNumber="27" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCHM.SITEID" OrderNumber="28" Mandatory=""/>
+            <def:leaf ID="LF.ADCHM" xlink:href="adchm.xpt">
+               <def:title>adchm.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADCM" Name="ADCM" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADCM"
+                       Purpose="Analysis"
+                       def:Structure="每人每事件一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADCM">
+            <Description>
+               <TranslatedText xml:lang="en">合并用药分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADCM.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADCM.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMYN" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.ID" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMTERM" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMINDIC" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.DOSE" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.FREQ" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.ROUTE" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMSTDTC" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMENDTC" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.CMONGO" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.ARM" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.FAS" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.PPS" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADCM.SS" OrderNumber="17" Mandatory=""/>
+            <def:leaf ID="LF.ADCM" xlink:href="adcm.xpt">
+               <def:title>adcm.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADEC" Name="ADEC" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADEC"
+                       Purpose="Analysis"
+                       def:Structure="每人每剂量或事件一记录"
+                       def:Class="干预"
+                       def:ArchiveLocationID="LF.ADEC">
+            <Description>
+               <TranslatedText xml:lang="en">注射干预分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADEC.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADEC.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECSTR" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECGG" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECINTL" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECV" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECMODE" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECDTIME" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECDTC" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECSTT" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECENT" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECDEP" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECTIMES" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECDOSE" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECSS" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADEC.ECOTH" OrderNumber="17" Mandatory=""/>
+            <def:leaf ID="LF.ADEC" xlink:href="adec.xpt">
+               <def:title>adec.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADFSGS" Name="ADFSGS" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADFSGS"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADFSGS">
+            <Description>
+               <TranslatedText xml:lang="en">肤色评价分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADFSGS.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADFSGS.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.FSGS" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.GSSPID" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.FJN" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.FJ" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.ARM" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.FAS" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.PPS" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.SS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.VISITNUM" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.ARMCD" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.EF" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADFSGS.SITEID" OrderNumber="15" Mandatory=""/>
+            <def:leaf ID="LF.ADFSGS" xlink:href="adfsgs.xpt">
+               <def:title>adfsgs.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADGS" Name="ADGS" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADGS"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADGS">
+            <Description>
+               <TranslatedText xml:lang="en">全局GAIS评价分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADGS.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADGS.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.FJ" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.ARM" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.FAS" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.PPS" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.SS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.VISITNUM" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.ARMCD" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.FJN" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.EF" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS.SITEID" OrderNumber="13" Mandatory=""/>
+            <def:leaf ID="LF.ADGS" xlink:href="adgs.xpt">
+               <def:title>adgs.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADGS2" Name="ADGS2" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADGS2"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADGS2">
+            <Description>
+               <TranslatedText xml:lang="en">研究者受试者GAIS分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADGS2.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADGS2.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.GSDTC" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.PPJN" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.PPJ" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SPJN" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SPJ" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.ARM" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.FAS" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.PPS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SS" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.VISITNUM" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.ARMCD" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.PEF" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SEF" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2.SITEID" OrderNumber="17" Mandatory=""/>
+            <def:leaf ID="LF.ADGS2" xlink:href="adgs2.xpt">
+               <def:title>adgs2.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADGS2PH" Name="ADGS2PH" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADGS2PH"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADGS2PH">
+            <Description>
+               <TranslatedText xml:lang="en">研究者受试者GAIS拍照记录</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADGS2PH.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADGS2PH.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.GSDTC" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.L1" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.R1" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.L2" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADGS2PH.R2" OrderNumber="8" Mandatory=""/>
+            <def:leaf ID="LF.ADGS2PH" xlink:href="adgs2ph.xpt">
+               <def:title>adgs2ph.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADMH" Name="ADMH" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADMH"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="事件"
+                       def:ArchiveLocationID="LF.ADMH">
+            <Description>
+               <TranslatedText xml:lang="en">病史分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADMH.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADMH.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.ID" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.MHTERM" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.MHDTC" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.MHTRT" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.TRTSTDTC" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.MHONGO" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.ARM" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.FAS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.PPS" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMH.SS" OrderNumber="13" Mandatory=""/>
+            <def:leaf ID="LF.ADMH" xlink:href="admh.xpt">
+               <def:title>admh.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADMYD" Name="ADMYD" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADMYD"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADMYD">
+            <Description>
+               <TranslatedText xml:lang="en">满意度分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADMYD.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADMYD.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.MYDSTAT" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.MYDNDRS" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.MYD" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.ARM" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.FAS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.PPS" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.SS" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.VISITNUM" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.ARMCD" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.MYDN" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADMYD.SITEID" OrderNumber="14" Mandatory=""/>
+            <def:leaf ID="LF.ADMYD" xlink:href="admyd.xpt">
+               <def:title>admyd.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADNX" Name="ADNX" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADNX"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADNX">
+            <Description>
+               <TranslatedText xml:lang="en">凝血实验室分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADNX.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADNX.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.NX" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.NXDTC" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.ID" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.PT" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.PTCS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.PTDESC" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.APTT" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.APTTCS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.APTTDESC" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.FIB" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.FIBCS" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADNX.FIBDESC" OrderNumber="15" Mandatory=""/>
+            <def:leaf ID="LF.ADNX" xlink:href="adnx.xpt">
+               <def:title>adnx.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADOP" Name="ADOP" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADOP"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="事件"
+                       def:ArchiveLocationID="LF.ADOP">
+            <Description>
+               <TranslatedText xml:lang="en">手术史分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADOP.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADOP.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.ID" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.OPTERM" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.OPDTC" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.OPSITE" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.OPFILLYN" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.FILLTXT" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.ARM" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.FAS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.PPS" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADOP.SS" OrderNumber="13" Mandatory=""/>
+            <def:leaf ID="LF.ADOP" xlink:href="adop.xpt">
+               <def:title>adop.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADRS" Name="ADRS" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADRS"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADRS">
+            <Description>
+               <TranslatedText xml:lang="en">妊娠检测分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADRS.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADRS.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.RSDTC" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.RSNDRS" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.RSORRESC" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.ARM" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.FAS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.PPS" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADRS.SS" OrderNumber="10" Mandatory=""/>
+            <def:leaf ID="LF.ADRS" xlink:href="adrs.xpt">
+               <def:title>adrs.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADSK" Name="ADSK" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADSK"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADSK">
+            <Description>
+               <TranslatedText xml:lang="en">皮肤水分检测分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADSK.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADSK.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SKDTC" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SKORRESC" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.ARM" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.FAS" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.PPS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SS" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.VISITNUM" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.ARMCD" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SKORRES" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.SITEID" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSK.VST" OrderNumber="14" Mandatory=""/>
+            <def:leaf ID="LF.ADSK" xlink:href="adsk.xpt">
+               <def:title>adsk.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADSL" Name="ADSL" Repeating="NO" IsReferenceData="No"
+                       SASDatasetName="ADSL"
+                       Purpose="Analysis"
+                       def:Structure="每人一记录"
+                       def:Class="特殊"
+                       def:ArchiveLocationID="LF.ADSL">
+            <Description>
+               <TranslatedText xml:lang="en">个体特征数据分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADSL.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.SUBJID" OrderNumber="2" Mandatory="Yes" KeySequence="1"
+                     Role="Identifier"/>
+            <ItemRef ItemOID="IT.ADSL.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.SEX" OrderNumber="4" Mandatory="Yes"
+                     Role="Subject Demographics"/>
+            <ItemRef ItemOID="IT.ADSL.BIRTH" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.HEIGHT" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.WEIGHT" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.RACE" OrderNumber="8" Mandatory="Yes"
+                     Role="Subject Demographics"/>
+            <ItemRef ItemOID="IT.ADSL.ROTH" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.GMSYN" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.GMY" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.OPYN" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.OPTXT" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.MHYN" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.MHTXT" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DMDTC" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.INIT" OrderNumber="17" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.ICDAT" OrderNumber="18" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.RANDYN" OrderNumber="19" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.RANDNUM" OrderNumber="20" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.RANDTC" OrderNumber="21" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.ARM" OrderNumber="22" Mandatory="Yes" Role="Treatment"/>
+            <ItemRef ItemOID="IT.ADSL.DSDAT" OrderNumber="23" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DSTDAT" OrderNumber="24" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DSTER1" OrderNumber="25" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DSTER2" OrderNumber="26" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DSTER3" OrderNumber="27" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.DSTER4" OrderNumber="28" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.FAS" OrderNumber="29" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.PPS" OrderNumber="30" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.SS" OrderNumber="31" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.BIRTHN" OrderNumber="32" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.ICDATN" OrderNumber="33" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.AGE" OrderNumber="34" Mandatory="Yes"
+                     Role="Subject Demographics"/>
+            <ItemRef ItemOID="IT.ADSL.HEIGHTM" OrderNumber="35" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.WEIGHTM" OrderNumber="36" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.RACEM" OrderNumber="37" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.SEXM" OrderNumber="38" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.ALLGM" OrderNumber="39" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.OPYNM" OrderNumber="40" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.HISBYNM" OrderNumber="41" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADSL.ARMCD" OrderNumber="42" Mandatory=""/>
+            <def:leaf ID="LF.ADSL" xlink:href="adsl.xpt">
+               <def:title>adsl.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADURI" Name="ADURI" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADURI"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADURI">
+            <Description>
+               <TranslatedText xml:lang="en">尿常规检测分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADURI.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADURI.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.URI" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.URIDTC" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.ID" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.WBC" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.WBCCS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.WBCDESC" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.PRO" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.PROCS" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.PRODESC" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.BLD" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.BLDCS" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.BLDDESC" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.ARM" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.FAS" OrderNumber="17" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.PPS" OrderNumber="18" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.SS" OrderNumber="19" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.VISITNUM" OrderNumber="20" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.ARMCD" OrderNumber="21" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADURI.SITEID" OrderNumber="22" Mandatory=""/>
+            <def:leaf ID="LF.ADURI" xlink:href="aduri.xpt">
+               <def:title>aduri.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemGroupDef OID="IG.ADVS" Name="ADVS" Repeating="Yes" IsReferenceData="No"
+                       SASDatasetName="ADVS"
+                       Purpose="Analysis"
+                       def:Structure="每人每时点每项目一记录"
+                       def:Class="发现"
+                       def:ArchiveLocationID="LF.ADVS">
+            <Description>
+               <TranslatedText xml:lang="en">生命体征分析集</TranslatedText>
+            </Description>
+            <ItemRef ItemOID="IT.ADVS.SITE" OrderNumber="1" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.SUBJID" OrderNumber="2" Mandatory="" KeySequence="1"/>
+            <ItemRef ItemOID="IT.ADVS.VISIT" OrderNumber="3" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.VSDTC" OrderNumber="4" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.VSNDRS" OrderNumber="5" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.ARM" OrderNumber="6" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.FAS" OrderNumber="7" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.PPS" OrderNumber="8" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.SS" OrderNumber="9" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.VISITNUM" OrderNumber="10" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.ARMCD" OrderNumber="11" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.SITEID" OrderNumber="12" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.HRATE" OrderNumber="13" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.BRETH" OrderNumber="14" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.TEMP" OrderNumber="15" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.SBP" OrderNumber="16" Mandatory=""/>
+            <ItemRef ItemOID="IT.ADVS.DBP" OrderNumber="17" Mandatory=""/>
+            <def:leaf ID="LF.ADVS" xlink:href="advs.xpt">
+               <def:title>advs.xpt</def:title>
+            </def:leaf>
+         </ItemGroupDef>
+         <ItemDef OID="IT.ADAE.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEYN" Name="AEYN" DataType="text" Length="3" SASFieldName="AEYN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">是否有不良事件</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SPID" Name="SPID" DataType="text" Length="6" SASFieldName="SPID"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">序号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AETERM" Name="AETERM" DataType="text" Length="33"
+                  SASFieldName="AETERM"
+                  def:DisplayFormat="$33">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件名称</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESTDTC" Name="AESTDTC" DataType="datetime" SASFieldName="AESTDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件开始发生</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESER" Name="AESER" DataType="text" Length="6"
+                  SASFieldName="AESER"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">严重程度</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEOPREL" Name="AEOPREL" DataType="text" Length="18"
+                  SASFieldName="AEOPREL"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">与手术的相 关性</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEREL" Name="AEREL" DataType="text" Length="15"
+                  SASFieldName="AEREL"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">与验证产 品植入的 相关性</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEACT" Name="AEACT" DataType="text" Length="15"
+                  SASFieldName="AEACT"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">采取的措 施</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEDRP" Name="AEDRP" DataType="text" Length="6"
+                  SASFieldName="AEDRP"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">AE 导致验证终止</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEOUT" Name="AEOUT" DataType="text" Length="24"
+                  SASFieldName="AEOUT"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件 结局</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEENDTC" Name="AEENDTC" DataType="datetime" SASFieldName="AEENDTC"
+                  def:DisplayFormat="$33">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件结束时间</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SAEYN" Name="SAEYN" DataType="text" Length="6"
+                  SASFieldName="SAEYN"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">是否为 SAE</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SAETXT" Name="SAETXT" DataType="text" Length="3"
+                  SASFieldName="SAETXT"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">若为SAE 请选择</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESERN" Name="AESERN" DataType="integer" Length="8"
+                  SASFieldName="AESERN"
+                  def:DisplayFormat="SER">
+            <Description>
+               <TranslatedText xml:lang="en">严重程度</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AERELN" Name="AERELN" DataType="integer" Length="8"
+                  SASFieldName="AERELN"
+                  def:DisplayFormat="REL">
+            <Description>
+               <TranslatedText xml:lang="en">与验证产 品植入的 相关性</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEOPRELN" Name="AEOPRELN" DataType="integer" Length="8"
+                  SASFieldName="AEOPRELN"
+                  def:DisplayFormat="REL">
+            <Description>
+               <TranslatedText xml:lang="en">与手术的相 关性</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEACTN" Name="AEACTN" DataType="integer" Length="8"
+                  SASFieldName="AEACTN"
+                  def:DisplayFormat="AEACT">
+            <Description>
+               <TranslatedText xml:lang="en">采取的措 施</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEOUTN" Name="AEOUTN" DataType="integer" Length="8"
+                  SASFieldName="AEOUTN"
+                  def:DisplayFormat="AEOUT">
+            <Description>
+               <TranslatedText xml:lang="en">不良事件 结局</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AESAEN" Name="AESAEN" DataType="integer" Length="8"
+                  SASFieldName="AESAEN"
+                  def:DisplayFormat="YN">
+            <Description>
+               <TranslatedText xml:lang="en">是否为 SAE</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AEDRPN" Name="AEDRPN" DataType="integer" Length="8"
+                  SASFieldName="AEDRPN"
+                  def:DisplayFormat="YN">
+            <Description>
+               <TranslatedText xml:lang="en">AE 导致验证终止</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.ARM"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADAE.AERPTERM" Name="AERPTERM" DataType="text" Length="33"
+                  SASFieldName="AERPTERM">
+            <Description>
+               <TranslatedText xml:lang="en">统计报告术语</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.BLD" Name="BLD" DataType="text" Length="15" SASFieldName="BLD"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">血常规</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.BLDDTC" Name="BLDDTC" DataType="datetime" SASFieldName="BLDDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">B检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.HB" Name="HB" DataType="text" Length="24" SASFieldName="HB"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">血红蛋白（HB）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.HBCS" Name="HBCS" DataType="text" Length="24" SASFieldName="HBCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">HB临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.HBDESC" Name="HBDESC" DataType="text" Length="3"
+                  SASFieldName="HBDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">HB异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.WBC" Name="WBC" DataType="text" Length="18" SASFieldName="WBC"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">白细胞计数（WBC）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.WBCCS" Name="WBCCS" DataType="text" Length="24"
+                  SASFieldName="WBCCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">WBC临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.WBCDESC" Name="WBCDESC" DataType="text" Length="3"
+                  SASFieldName="WBCDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">WBC异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.RBC" Name="RBC" DataType="text" Length="18" SASFieldName="RBC"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">红细胞计数 (RBC)</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.RBCCS" Name="RBCCS" DataType="text" Length="24"
+                  SASFieldName="RBCCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">RBC临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.RBCDESC" Name="RBCDESC" DataType="text" Length="3"
+                  SASFieldName="RBCDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">RBC异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.PLT" Name="PLT" DataType="text" Length="24" SASFieldName="PLT"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">血小板计数（PLT）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.PLTCS" Name="PLTCS" DataType="text" Length="24"
+                  SASFieldName="PLTCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">PLT临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.PLTDESC" Name="PLTDESC" DataType="text" Length="3"
+                  SASFieldName="PLTDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">PLT异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.NEU" Name="NEU" DataType="text" Length="18" SASFieldName="NEU"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">中性粒细胞(NEUT)</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.NEUCS" Name="NEUCS" DataType="text" Length="24"
+                  SASFieldName="NEUCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">NET临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.NEUDESC" Name="NEUDESC" DataType="text" Length="3"
+                  SASFieldName="NEUDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">NET异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADBLD.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.CHM" Name="CHM" DataType="text" Length="15" SASFieldName="CHM"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">肝肾功能</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.CHMDTC" Name="CHMDTC" DataType="datetime" SASFieldName="CHMDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">C检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ALT" Name="ALT" DataType="text" Length="21" SASFieldName="ALT"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">谷丙转氨酶（ALT）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ALTCS" Name="ALTCS" DataType="text" Length="24"
+                  SASFieldName="ALTCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">ALT临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ALTDESC" Name="ALTDESC" DataType="text" Length="3"
+                  SASFieldName="ALTDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">ALT异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.AST" Name="AST" DataType="text" Length="21" SASFieldName="AST"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">谷草转氨酶（AST）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ASTCS" Name="ASTCS" DataType="text" Length="24"
+                  SASFieldName="ASTCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">AST临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ASTDESC" Name="ASTDESC" DataType="text" Length="3"
+                  SASFieldName="ASTDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">AST异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.CR" Name="CR" DataType="text" Length="21" SASFieldName="CR"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">肌酐（Cr）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.CRCS" Name="CRCS" DataType="text" Length="24" SASFieldName="CRCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">CR临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.CRDESC" Name="CRDESC" DataType="text" Length="3"
+                  SASFieldName="CRDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">CR异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.BUN" Name="BUN" DataType="text" Length="3" SASFieldName="BUN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">尿素氮（BUN）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.BUNCS" Name="BUNCS" DataType="text" Length="6"
+                  SASFieldName="BUNCS"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">BUN临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.BUNDESC" Name="BUNDESC" DataType="text" Length="3"
+                  SASFieldName="BUNDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">BUN异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.URE" Name="URE" DataType="text" Length="18" SASFieldName="URE"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">尿素（UREA</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.URECS" Name="URECS" DataType="text" Length="24"
+                  SASFieldName="URECS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">UR临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.UREDESC" Name="UREDESC" DataType="text" Length="3"
+                  SASFieldName="UREDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">UR异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCHM.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.VISIT" Name="VISIT" DataType="text" Length="42"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$42">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMYN" Name="CMYN" DataType="text" Length="6" SASFieldName="CMYN"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">试验期间是否有合并用药：</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMTERM" Name="CMTERM" DataType="text" Length="39"
+                  SASFieldName="CMTERM"
+                  def:DisplayFormat="$39">
+            <Description>
+               <TranslatedText xml:lang="en">药物通用名</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMINDIC" Name="CMINDIC" DataType="text" Length="63"
+                  SASFieldName="CMINDIC"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">适应症</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.DOSE" Name="DOSE" DataType="text" Length="21" SASFieldName="DOSE"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">单次剂量</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.FREQ" Name="FREQ" DataType="text" Length="15" SASFieldName="FREQ"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">用药频率</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.ROUTE" Name="ROUTE" DataType="text" Length="15"
+                  SASFieldName="ROUTE"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">给药途径</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMSTDTC" Name="CMSTDTC" DataType="text" Length="30"
+                  SASFieldName="CMSTDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">开始日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMENDTC" Name="CMENDTC" DataType="text" Length="33"
+                  SASFieldName="CMENDTC"
+                  def:DisplayFormat="$33">
+            <Description>
+               <TranslatedText xml:lang="en">结束日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.CMONGO" Name="CMONGO" DataType="text" Length="6"
+                  SASFieldName="CMONGO"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">研究结束 后仍使用</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADCM.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.VISIT" Name="VISIT" DataType="text" Length="42"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$42">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECSTR" Name="ECSTR" DataType="text" Length="6"
+                  SASFieldName="ECSTR"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">负压强度</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECGG" Name="ECGG" DataType="text" Length="36" SASFieldName="ECGG"
+                  def:DisplayFormat="$36">
+            <Description>
+               <TranslatedText xml:lang="en">注射规格</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECINTL" Name="ECINTL" DataType="text" Length="12"
+                  SASFieldName="ECINTL"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">时间间隔</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECV" Name="ECV" DataType="text" Length="12" SASFieldName="ECV"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">推进速度</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECMODE" Name="ECMODE" DataType="text" Length="54"
+                  SASFieldName="ECMODE"
+                  def:DisplayFormat="$54">
+            <Description>
+               <TranslatedText xml:lang="en">注射模式</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECDTIME" Name="ECDTIME" DataType="text" Length="57"
+                  SASFieldName="ECDTIME"
+                  def:DisplayFormat="$57">
+            <Description>
+               <TranslatedText xml:lang="en">剂量注射次数</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECDTC" Name="ECDTC" DataType="datetime" SASFieldName="ECDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">注射日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECSTT" Name="ECSTT" DataType="text" Length="15"
+                  SASFieldName="ECSTT"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">起始时间</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECENT" Name="ECENT" DataType="text" Length="15"
+                  SASFieldName="ECENT"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">结束时间</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECDEP" Name="ECDEP" DataType="text" Length="30"
+                  SASFieldName="ECDEP"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">注射深度</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECTIMES" Name="ECTIMES" DataType="text" Length="12"
+                  SASFieldName="ECTIMES"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">注射次数</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECDOSE" Name="ECDOSE" DataType="text" Length="18"
+                  SASFieldName="ECDOSE"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">注射总剂量</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECSS" Name="ECSS" DataType="text" Length="6" SASFieldName="ECSS"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">手术情况</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADEC.ECOTH" Name="ECOTH" DataType="text" Length="3"
+                  SASFieldName="ECOTH"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">异常描述</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.SITE" Name="SITE" DataType="text" Length="24"
+                  SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.FSGS" Name="FSGS" DataType="text" Length="15"
+                  SASFieldName="FSGS"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">FSGS</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.GSSPID" Name="GSSPID" DataType="text" Length="15"
+                  SASFieldName="GSSPID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.FJN" Name="FJN" DataType="text" Length="3" SASFieldName="FJN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">研究者评价</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.FS"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.FJ" Name="FJ" DataType="text" Length="12" SASFieldName="FJ"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">分类</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.EF" Name="EF" DataType="integer" Length="8" SASFieldName="EF">
+            <Description>
+               <TranslatedText xml:lang="en">是否有效</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.EF"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADFSGS.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.FJ" Name="FJ" DataType="text" Length="27" SASFieldName="FJ"
+                  def:DisplayFormat="$27">
+            <Description>
+               <TranslatedText xml:lang="en">全局美容效果分级</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.FJN" Name="FJN" DataType="text" Length="27" SASFieldName="FJN">
+            <Description>
+               <TranslatedText xml:lang="en">效果分级N</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.GAIS"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.EF" Name="EF" DataType="integer" Length="8" SASFieldName="EF">
+            <Description>
+               <TranslatedText xml:lang="en">是否有效</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.EF"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.GSDTC" Name="GSDTC" DataType="datetime" SASFieldName="GSDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">拍照日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.PPJN" Name="PPJN" DataType="text" Length="3" SASFieldName="PPJN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">研究者评价</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.GAIS"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.PPJ" Name="PPJ" DataType="text" Length="21" SASFieldName="PPJ"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">P全局美容效果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SPJN" Name="SPJN" DataType="text" Length="3" SASFieldName="SPJN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">受试者评价</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.GAIS"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SPJ" Name="SPJ" DataType="text" Length="21" SASFieldName="SPJ"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">S全局美容效果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.PEF" Name="PEF" DataType="integer" Length="8" SASFieldName="PEF">
+            <Description>
+               <TranslatedText xml:lang="en">研究者评价是否有效</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SEF" Name="SEF" DataType="integer" Length="8" SASFieldName="SEF">
+            <Description>
+               <TranslatedText xml:lang="en">受试者评价是否有效</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.SITE" Name="SITE" DataType="text" Length="24"
+                  SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.GSDTC" Name="GSDTC" DataType="datetime" SASFieldName="GSDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">拍照日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.L1" Name="L1" DataType="text" Length="3" SASFieldName="L1"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">左侧位45</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.R1" Name="R1" DataType="text" Length="3" SASFieldName="R1"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">右侧位45°</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.L2" Name="L2" DataType="text" Length="3" SASFieldName="L2"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">左侧位90°</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADGS2PH.R2" Name="R2" DataType="text" Length="3" SASFieldName="R2"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">右侧位90°</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.VISIT" Name="VISIT" DataType="text" Length="6"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.MHTERM" Name="MHTERM" DataType="text" Length="27"
+                  SASFieldName="MHTERM"
+                  def:DisplayFormat="$27">
+            <Description>
+               <TranslatedText xml:lang="en">诊断</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.MHDTC" Name="MHDTC" DataType="text" Length="63"
+                  SASFieldName="MHDTC"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">诊断日期 （年月）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.MHTRT" Name="MHTRT" DataType="text" Length="78"
+                  SASFieldName="MHTRT"
+                  def:DisplayFormat="$78">
+            <Description>
+               <TranslatedText xml:lang="en">用药名称 （通用名）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.TRTSTDTC" Name="TRTSTDTC" DataType="datetime"
+                  SASFieldName="TRTSTDTC"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">治疗时间 （年月）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.MHONGO" Name="MHONGO" DataType="text" Length="3"
+                  SASFieldName="MHONGO"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">继续 使用</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMH.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.MYDSTAT" Name="MYDSTAT" DataType="text" Length="3"
+                  SASFieldName="MYDSTAT"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">是否进行满意度评价</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.MYDNDRS" Name="MYDNDRS" DataType="text" Length="6"
+                  SASFieldName="MYDNDRS"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">未评价原因</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.MYD" Name="MYD" DataType="text" Length="30" SASFieldName="MYD"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">患者满意度评价</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.MYD"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.MYDN" Name="MYDN" DataType="integer" Length="8"
+                  SASFieldName="MYDN">
+            <Description>
+               <TranslatedText xml:lang="en">满意度N</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADMYD.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.NX" Name="NX" DataType="text" Length="15" SASFieldName="NX"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">凝血检查</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.NXDTC" Name="NXDTC" DataType="text" Length="30"
+                  SASFieldName="NXDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">N检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.PT" Name="PT" DataType="text" Length="21" SASFieldName="PT"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">凝血酶原时间(PT)</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.PTCS" Name="PTCS" DataType="text" Length="24" SASFieldName="PTCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">PT临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.PTDESC" Name="PTDESC" DataType="text" Length="3"
+                  SASFieldName="PTDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">PT异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.APTT" Name="APTT" DataType="text" Length="21" SASFieldName="APTT"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">活化部分凝血活酶时间(APTT)</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.APTTCS" Name="APTTCS" DataType="text" Length="24"
+                  SASFieldName="APTTCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">APTT临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.APTTDESC" Name="APTTDESC" DataType="text" Length="3"
+                  SASFieldName="APTTDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">APTT异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.FIB" Name="FIB" DataType="text" Length="21" SASFieldName="FIB"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">凝血酶时间（TT）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.FIBCS" Name="FIBCS" DataType="text" Length="24"
+                  SASFieldName="FIBCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">TT临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADNX.FIBDESC" Name="FIBDESC" DataType="text" Length="3"
+                  SASFieldName="FIBDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">TT异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.VISIT" Name="VISIT" DataType="text" Length="6"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.OPTERM" Name="OPTERM" DataType="text" Length="24"
+                  SASFieldName="OPTERM"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">整形治疗名称</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.OPDTC" Name="OPDTC" DataType="text" Length="30"
+                  SASFieldName="OPDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">治疗日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.OPSITE" Name="OPSITE" DataType="text" Length="6"
+                  SASFieldName="OPSITE"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">治疗部位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.OPFILLYN" Name="OPFILLYN" DataType="text" Length="3"
+                  SASFieldName="OPFILLYN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">是否使用填充剂</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.FILLTXT" Name="FILLTXT" DataType="text" Length="3"
+                  SASFieldName="FILLTXT"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">名称</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADOP.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.RSDTC" Name="RSDTC" DataType="datetime" SASFieldName="RSDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.RSNDRS" Name="RSNDRS" DataType="text" Length="15"
+                  SASFieldName="RSNDRS"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">未查</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.RSORRESC" Name="RSORRESC" DataType="text" Length="9"
+                  SASFieldName="RSORRESC"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">妊娠试验结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADRS.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SKDTC" Name="SKDTC" DataType="datetime" SASFieldName="SKDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SKORRESC" Name="SKORRESC" DataType="text" Length="60"
+                  SASFieldName="SKORRESC"
+                  def:DisplayFormat="$60">
+            <Description>
+               <TranslatedText xml:lang="en">检测结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SKORRES" Name="SKORRES" DataType="float" Length="5"
+                  SignificantDigits="2"
+                  SASFieldName="SKORRES">
+            <Description>
+               <TranslatedText xml:lang="en">检测结果N</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSK.VST" Name="VST" DataType="integer" Length="8" SASFieldName="VST">
+            <Description>
+               <TranslatedText xml:lang="en">访视（周）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.VISIT" Name="VISIT" DataType="text" Length="6"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SEX" Name="SEX" DataType="text" Length="3" SASFieldName="SEX"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">性别</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.BIRTH" Name="BIRTH" DataType="datetime" SASFieldName="BIRTH"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">出生日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.HEIGHT" Name="HEIGHT" DataType="text" Length="9"
+                  SASFieldName="HEIGHT"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">身 高</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.WEIGHT" Name="WEIGHT" DataType="text" Length="12"
+                  SASFieldName="WEIGHT"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">体 重</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RACE" Name="RACE" DataType="text" Length="6" SASFieldName="RACE"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">民 族</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ROTH" Name="ROTH" DataType="text" Length="9" SASFieldName="ROTH"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">其他</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.GMSYN" Name="GMSYN" DataType="text" Length="3"
+                  SASFieldName="GMSYN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">有无过敏史</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.GMY" Name="GMY" DataType="text" Length="15" SASFieldName="GMY"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">有</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.OPYN" Name="OPYN" DataType="text" Length="18" SASFieldName="OPYN"
+                  def:DisplayFormat="$18">
+            <Description>
+               <TranslatedText xml:lang="en">有无整形史</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.OPTXT" Name="OPTXT" DataType="text" Length="15"
+                  SASFieldName="OPTXT"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">有整形史</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.MHYN" Name="MHYN" DataType="text" Length="27" SASFieldName="MHYN"
+                  def:DisplayFormat="$27">
+            <Description>
+               <TranslatedText xml:lang="en">有无既往病史、现病史、用药�</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.MHTXT" Name="MHTXT" DataType="text" Length="15"
+                  SASFieldName="MHTXT"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">既往史</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DMDTC" Name="DMDTC" DataType="datetime" SASFieldName="DMDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">访视日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.INIT" Name="INIT" DataType="text" Length="12" SASFieldName="INIT"
+                  def:DisplayFormat="$12">
+            <Description>
+               <TranslatedText xml:lang="en">受试者姓名缩写</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ICDAT" Name="ICDAT" DataType="datetime" SASFieldName="ICDAT"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">签署日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RANDYN" Name="RANDYN" DataType="text" Length="3"
+                  SASFieldName="RANDYN"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">是否随机</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RANDNUM" Name="RANDNUM" DataType="text" Length="9"
+                  SASFieldName="RANDNUM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RANDTC" Name="RANDTC" DataType="datetime" SASFieldName="RANDTC"
+                  def:DisplayFormat="$57">
+            <Description>
+               <TranslatedText xml:lang="en">随机日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSDAT" Name="DSDAT" DataType="datetime" SASFieldName="DSDAT"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">受试者研究终点时间</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSTDAT" Name="DSTDAT" DataType="datetime" SASFieldName="DSTDAT"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">受试者脱落剔除日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSTER1" Name="DSTER1" DataType="text" Length="69"
+                  SASFieldName="DSTER1"
+                  def:DisplayFormat="$69">
+            <Description>
+               <TranslatedText xml:lang="en">脱落终止的主要原因是</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSTER2" Name="DSTER2" DataType="text" Length="33"
+                  SASFieldName="DSTER2"
+                  def:DisplayFormat="$33">
+            <Description>
+               <TranslatedText xml:lang="en">其它的原因</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSTER3" Name="DSTER3" DataType="text" Length="3"
+                  SASFieldName="DSTER3"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">剔除的主要原因是</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.DSTER4" Name="DSTER4" DataType="text" Length="3"
+                  SASFieldName="DSTER4"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">其它的原因</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.BIRTHN" Name="BIRTHN" DataType="integer" Length="8"
+                  SASFieldName="BIRTHN">
+            <Description>
+               <TranslatedText xml:lang="en">生日</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ICDATN" Name="ICDATN" DataType="integer" Length="8"
+                  SASFieldName="ICDATN">
+            <Description>
+               <TranslatedText xml:lang="en">知情同意日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.AGE" Name="AGE" DataType="integer" Length="8" SASFieldName="AGE">
+            <Description>
+               <TranslatedText xml:lang="en">年龄</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.HEIGHTM" Name="HEIGHTM" DataType="integer" Length="8"
+                  SASFieldName="HEIGHTM">
+            <Description>
+               <TranslatedText xml:lang="en">身高</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.WEIGHTM" Name="WEIGHTM" DataType="float" Length="3"
+                  SignificantDigits="1"
+                  SASFieldName="WEIGHTM">
+            <Description>
+               <TranslatedText xml:lang="en">体重</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.RACEM" Name="RACEM" DataType="integer" Length="8"
+                  SASFieldName="RACEM">
+            <Description>
+               <TranslatedText xml:lang="en">种族</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.SEXM" Name="SEXM" DataType="integer" Length="8"
+                  SASFieldName="SEXM">
+            <Description>
+               <TranslatedText xml:lang="en">性别</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ALLGM" Name="ALLGM" DataType="integer" Length="8"
+                  SASFieldName="ALLGM">
+            <Description>
+               <TranslatedText xml:lang="en">过敏是否</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.OPYNM" Name="OPYNM" DataType="integer" Length="8"
+                  SASFieldName="OPYNM">
+            <Description>
+               <TranslatedText xml:lang="en">手术是否</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.HISBYNM" Name="HISBYNM" DataType="integer" Length="8"
+                  SASFieldName="HISBYNM">
+            <Description>
+               <TranslatedText xml:lang="en">既往史是否</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADSL.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.URI" Name="URI" DataType="text" Length="15" SASFieldName="URI"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">尿常规</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.URIDTC" Name="URIDTC" DataType="datetime" SASFieldName="URIDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">U检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.ID" Name="ID" DataType="text" Length="15" SASFieldName="ID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.WBC" Name="WBC" DataType="text" Length="21" SASFieldName="WBC"
+                  def:DisplayFormat="$21">
+            <Description>
+               <TranslatedText xml:lang="en">U白细胞（WBC）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.WBCCS" Name="WBCCS" DataType="text" Length="24"
+                  SASFieldName="WBCCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">UW临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.WBCDESC" Name="WBCDESC" DataType="text" Length="3"
+                  SASFieldName="WBCDESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">UW异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.PRO" Name="PRO" DataType="text" Length="9" SASFieldName="PRO"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">尿蛋白（PRO）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.PROCS" Name="PROCS" DataType="text" Length="24"
+                  SASFieldName="PROCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">UP临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.PRODESC" Name="PRODESC" DataType="text" Length="3"
+                  SASFieldName="PRODESC"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">UP异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.BLD" Name="BLD" DataType="text" Length="6" SASFieldName="BLD"
+                  def:DisplayFormat="$6">
+            <Description>
+               <TranslatedText xml:lang="en">尿隐血（BLD）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.BLDCS" Name="BLDCS" DataType="text" Length="24"
+                  SASFieldName="BLDCS"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">UB临床意义判定</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.BLDDESC" Name="BLDDESC" DataType="text" Length="42"
+                  SASFieldName="BLDDESC"
+                  def:DisplayFormat="$42">
+            <Description>
+               <TranslatedText xml:lang="en">UB异常注释</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADURI.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.SITE" Name="SITE" DataType="text" Length="24" SASFieldName="SITE"
+                  def:DisplayFormat="$24">
+            <Description>
+               <TranslatedText xml:lang="en">研究单位</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.SUBJID" Name="SUBJID" DataType="text" Length="15"
+                  SASFieldName="SUBJID"
+                  def:DisplayFormat="$15">
+            <Description>
+               <TranslatedText xml:lang="en">受试者</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.VISIT" Name="VISIT" DataType="text" Length="63"
+                  SASFieldName="VISIT"
+                  def:DisplayFormat="$63">
+            <Description>
+               <TranslatedText xml:lang="en">随访</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.VSDTC" Name="VSDTC" DataType="datetime" SASFieldName="VSDTC"
+                  def:DisplayFormat="$30">
+            <Description>
+               <TranslatedText xml:lang="en">检查日期</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.VSNDRS" Name="VSNDRS" DataType="text" Length="3"
+                  SASFieldName="VSNDRS"
+                  def:DisplayFormat="$3">
+            <Description>
+               <TranslatedText xml:lang="en">未查</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.ARM" Name="ARM" DataType="text" Length="9" SASFieldName="ARM"
+                  def:DisplayFormat="$9">
+            <Description>
+               <TranslatedText xml:lang="en">随机结果</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.FAS" Name="FAS" DataType="integer" Length="8" SASFieldName="FAS">
+            <Description>
+               <TranslatedText xml:lang="en">全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.PPS" Name="PPS" DataType="integer" Length="8" SASFieldName="PPS">
+            <Description>
+               <TranslatedText xml:lang="en">符合方案集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.SS" Name="SS" DataType="integer" Length="8" SASFieldName="SS">
+            <Description>
+               <TranslatedText xml:lang="en">安全分析集</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.CODELIST.YN"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.VISITNUM" Name="VISITNUM" DataType="integer" Length="8"
+                  SASFieldName="VISITNUM">
+            <Description>
+               <TranslatedText xml:lang="en">访视序号</TranslatedText>
+            </Description>
+            <CodeListRef CodeListOID="CL.VISIT"/>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.ARMCD" Name="ARMCD" DataType="integer" Length="8"
+                  SASFieldName="ARMCD">
+            <Description>
+               <TranslatedText xml:lang="en">干预组别代码</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.SITEID" Name="SITEID" DataType="text" Length="15"
+                  SASFieldName="SITEID">
+            <Description>
+               <TranslatedText xml:lang="en">中心编号</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.HRATE" Name="HRATE" DataType="integer" Length="8"
+                  SASFieldName="HRATE">
+            <Description>
+               <TranslatedText xml:lang="en">静息心率</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.BRETH" Name="BRETH" DataType="integer" Length="8"
+                  SASFieldName="BRETH">
+            <Description>
+               <TranslatedText xml:lang="en">呼吸</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.TEMP" Name="TEMP" DataType="float" Length="3"
+                  SignificantDigits="1"
+                  SASFieldName="TEMP">
+            <Description>
+               <TranslatedText xml:lang="en">体 温</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.SBP" Name="SBP" DataType="integer" Length="8" SASFieldName="SBP">
+            <Description>
+               <TranslatedText xml:lang="en">血压（收缩压）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <ItemDef OID="IT.ADVS.DBP" Name="DBP" DataType="integer" Length="8" SASFieldName="DBP">
+            <Description>
+               <TranslatedText xml:lang="en">血压（舒张压）</TranslatedText>
+            </Description>
+         </ItemDef>
+         <CodeList OID="CL.ARM" Name="ARM" DataType="">
+            <CodeListItem CodedValue="0" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">对照组</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="1" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.DSTERM" Name="DSTERM" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">失访</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">不良事件</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">受试者自动退出试验</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">研究者决定受试者退出试验</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="5" OrderNumber="5">
+               <Decode>
+                  <TranslatedText xml:lang="中文">其它</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.EF" Name="EF" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">有效</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="0" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">无效</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.FMYN" Name="FMYN" DataType="">
+            <CodeListItem CodedValue="0" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">是</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="1" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">否</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.FS" Name="FS" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">1</TranslatedText>
+               </Decode>
+               <Alias Name="完全改善" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">2</TranslatedText>
+               </Decode>
+               <Alias Name="明显改善" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">3</TranslatedText>
+               </Decode>
+               <Alias Name="稍有改善" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">4</TranslatedText>
+               </Decode>
+               <Alias Name="无效" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="5" OrderNumber="5">
+               <Decode>
+                  <TranslatedText xml:lang="中文">5</TranslatedText>
+               </Decode>
+               <Alias Name="恶化" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.GAIS" Name="GAIS" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">改善非常明显</TranslatedText>
+               </Decode>
+               <Alias Name="GAIS" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">改善明显</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">有一定程度改善</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">没有变化</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="5" OrderNumber="5">
+               <Decode>
+                  <TranslatedText xml:lang="中文">比以前更糟</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.IND" Name="IND" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">正常</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">异常但无临床意义</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">异常且有临床意义</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">未查</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.MYD" Name="MYD" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">1分</TranslatedText>
+               </Decode>
+               <Alias Name="很不满意" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">2分</TranslatedText>
+               </Decode>
+               <Alias Name="不满意" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">3分</TranslatedText>
+               </Decode>
+               <Alias Name="一般" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">4分</TranslatedText>
+               </Decode>
+               <Alias Name="满意" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+            <CodeListItem CodedValue="5" OrderNumber="5">
+               <Decode>
+                  <TranslatedText xml:lang="中文">5分</TranslatedText>
+               </Decode>
+               <Alias Name="非常满意" Context="nci:ExtCodeID"/>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.RAC" Name="RAC" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">汉族</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">其他</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.SUBYN" Name="SUBYN" DataType="">
+            <CodeListItem CodedValue="0" OrderNumber="0">
+               <Decode>
+                  <TranslatedText xml:lang="中文">否</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">是</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.TRT" Name="TRT" DataType="">
+            <CodeListItem CodedValue="0" OrderNumber="0">
+               <Decode>
+                  <TranslatedText xml:lang="中文">对照组</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.XB" Name="XB" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">男</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">女</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.YN" Name="YN" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">是</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="0" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">否</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.CODELIST.YW" Name="YW" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">有</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">无</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <CodeList OID="CL.VISIT" Name="VISIT" DataType="">
+            <CodeListItem CodedValue="1" OrderNumber="1">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：筛选期/基线 对照组：筛选期/基线</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="2" OrderNumber="2">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：首次注射 对照组：随机化</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="3" OrderNumber="3">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第一次注射后一周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="4" OrderNumber="4">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第一次注射后二周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="5" OrderNumber="5">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第二次注射 对照组：随机化后4周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="6" OrderNumber="6">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第2次治疗后第1周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="7" OrderNumber="7">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第2次治疗后第2周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="8" OrderNumber="8">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第三次注射 对照组：随机化后8周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="9" OrderNumber="9">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第3次治疗后第4周  对照组：随机化后12周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+            <CodeListItem CodedValue="10" OrderNumber="10">
+               <Decode>
+                  <TranslatedText xml:lang="中文">试验组：第3次治疗后第12周  对照组：随机化后24周</TranslatedText>
+               </Decode>
+            </CodeListItem>
+         </CodeList>
+         <def:leaf ID="LF.adrg" xlink:href="adrg.doc">
+            <def:title>分析数据说明文件</def:title>
+         </def:leaf>
+      </MetaDataVersion>
+   </Study>
+</ODM>
